@@ -1,0 +1,1430 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>釜山遠征のお金ガイド by melo.</title>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --pink: #ffb6c8;
+    --pink-light: #ffe0ea;
+    --pink-deep: #f4829a;
+    --lavender: #d8b4fe;
+    --lavender-light: #f0e6ff;
+    --lavender-deep: #a855f7;
+    --mint: #b9f0e0;
+    --yellow: #fff3b0;
+    --cream: #fffaf5;
+    --text: #3d2a35;
+    --text-soft: #7a5a68;
+    --white: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Zen Maru Gothic', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #ffd6e7 0%, #e8d5ff 40%, #c7f0e4 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(255,255,255,0.5) 0%, transparent 70%);
+    top: -100px; left: -100px;
+    border-radius: 50%;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(216,180,254,0.4) 0%, transparent 70%);
+    bottom: -80px; right: -80px;
+    border-radius: 50%;
+  }
+
+  .hero-emoji {
+    font-size: 3rem;
+    margin-bottom: 16px;
+    animation: float 3s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+
+  .hero-tag {
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(8px);
+    border: 1.5px solid rgba(244,130,154,0.4);
+    color: var(--pink-deep);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 6px 18px;
+    border-radius: 99px;
+    margin-bottom: 20px;
+    display: inline-block;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.8rem, 7vw, 3rem);
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero h1 span {
+    background: linear-gradient(135deg, var(--pink-deep), var(--lavender-deep));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+    color: var(--text-soft);
+    line-height: 1.8;
+    max-width: 340px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-deco {
+    position: absolute;
+    font-size: 4rem;
+    opacity: 0.12;
+    pointer-events: none;
+  }
+  .hero-deco.d1 { top: 10%; left: 5%; transform: rotate(-20deg); }
+  .hero-deco.d2 { top: 20%; right: 8%; transform: rotate(15deg); font-size: 3rem; }
+  .hero-deco.d3 { bottom: 15%; left: 10%; transform: rotate(10deg); font-size: 2.5rem; }
+  .hero-deco.d4 { bottom: 10%; right: 5%; transform: rotate(-15deg); }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-soft);
+    font-size: 0.75rem;
+    animation: bounce 2s ease-in-out infinite;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(6px); }
+  }
+
+  /* ===== SECTION BASE ===== */
+  section {
+    padding: 64px 24px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .section-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--pink-deep);
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+
+  .section-sub {
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    line-height: 1.8;
+    margin-bottom: 32px;
+  }
+
+  /* ===== FAIL CARD ===== */
+  .fail-card {
+    background: linear-gradient(135deg, #fff0f5, #f8edff);
+    border: 2px solid var(--pink-light);
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 16px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .fail-card::before {
+    content: '😭';
+    font-size: 5rem;
+    position: absolute;
+    right: -10px;
+    bottom: -10px;
+    opacity: 0.12;
+  }
+
+  .fail-card .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--pink-deep);
+    background: var(--pink-light);
+    padding: 4px 12px;
+    border-radius: 99px;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+
+  .fail-card p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: var(--text);
+  }
+
+  .fail-card .big-num {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--pink-deep);
+    display: block;
+    margin: 8px 0;
+  }
+
+  /* ===== COMPARE TABLE ===== */
+  .compare-section {
+    background: linear-gradient(160deg, #fff5f8, #f5eeff);
+    padding: 64px 0;
+    margin: 0;
+    max-width: 100%;
+  }
+
+  .compare-inner {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  .compare-card {
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(244,130,154,0.12);
+    margin-bottom: 20px;
+  }
+
+  .compare-header {
+    padding: 20px 24px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .compare-header.wowpass { background: linear-gradient(135deg, #ff8fab, #c77dff); }
+  .compare-header.credit { background: linear-gradient(135deg, #ffd166, #ff9a76); }
+  .compare-header.namane { background: linear-gradient(135deg, #a8edea, #fed6e3); }
+
+  .compare-header .icon {
+    width: 44px; height: 44px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+  }
+
+  .compare-header h3 {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+
+  .compare-header .sub {
+    color: rgba(255,255,255,0.85);
+    font-size: 0.75rem;
+  }
+
+  .compare-body {
+    padding: 20px 24px;
+  }
+
+  .compare-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px dashed #f0e6ee;
+    font-size: 0.85rem;
+  }
+
+  .compare-row:last-child { border-bottom: none; }
+
+  .compare-row .key {
+    color: var(--text-soft);
+    min-width: 90px;
+    flex-shrink: 0;
+    font-size: 0.8rem;
+  }
+
+  .compare-row .val {
+    color: var(--text);
+    font-weight: 500;
+    line-height: 1.6;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 99px;
+    margin-left: 4px;
+  }
+  .badge.good { background: #d1fae5; color: #065f46; }
+  .badge.warn { background: #fef3c7; color: #92400e; }
+  .badge.bad { background: #fee2e2; color: #991b1b; }
+
+  /* ===== NAMANE NOTE ===== */
+  .namane-note {
+    background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 8px;
+    border-left: 4px solid var(--lavender);
+  }
+
+  .namane-note p {
+    font-size: 0.85rem;
+    line-height: 1.8;
+    color: var(--text);
+  }
+
+  /* ===== FEE RANKING ===== */
+  .fee-rank {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .fee-item {
+    background: white;
+    border-radius: 16px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 4px 16px rgba(244,130,154,0.08);
+  }
+
+  .fee-rank-num {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .fee-rank-num.r1 { background: linear-gradient(135deg, #ffd700, #ffb300); color: white; }
+  .fee-rank-num.r2 { background: linear-gradient(135deg, #c0c0c0, #9e9e9e); color: white; }
+  .fee-rank-num.r3 { background: linear-gradient(135deg, #cd7f32, #a0522d); color: white; }
+  .fee-rank-num.r4 { background: #f5f0f3; color: var(--text-soft); }
+
+  .fee-info { flex: 1; }
+  .fee-name { font-weight: 700; font-size: 0.9rem; margin-bottom: 2px; }
+  .fee-cards { font-size: 0.75rem; color: var(--text-soft); }
+
+  .fee-pct {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--pink-deep);
+  }
+
+  /* ===== HOW TO USE ===== */
+  .howto-section {
+    background: linear-gradient(160deg, #fce4ec 0%, #e8d5ff 100%);
+    padding: 64px 0;
+    max-width: 100%;
+  }
+
+  .howto-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 16px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(168,85,247,0.1);
+  }
+
+  .howto-card .scene-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 99px;
+    display: inline-block;
+    margin-bottom: 12px;
+  }
+
+  .howto-card.blue .scene-badge { background: #dbeafe; color: #1d4ed8; }
+  .howto-card.purple .scene-badge { background: #ede9fe; color: #6d28d9; }
+
+  .howto-card h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .howto-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .howto-card ul li {
+    font-size: 0.85rem;
+    color: var(--text);
+    line-height: 1.6;
+    padding-left: 20px;
+    position: relative;
+  }
+
+  .howto-card ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--pink-deep);
+    font-weight: 700;
+  }
+
+  .howto-card .bg-icon {
+    position: absolute;
+    right: 16px;
+    bottom: 12px;
+    font-size: 3.5rem;
+    opacity: 0.1;
+  }
+
+  /* ===== LOCATION LIST ===== */
+  .location-section {
+    padding: 64px 24px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .area-block {
+    margin-bottom: 28px;
+  }
+
+  .area-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    color: var(--lavender-deep);
+  }
+
+  .area-title span {
+    background: var(--lavender-light);
+    padding: 4px 14px;
+    border-radius: 99px;
+  }
+
+  .loc-item {
+    background: white;
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    border: 1.5px solid #fce4ec;
+  }
+
+  .loc-name-jp { font-weight: 700; font-size: 0.9rem; }
+  .loc-name-kr { font-size: 0.75rem; color: var(--text-soft); }
+  .loc-addr { font-size: 0.72rem; color: #b0899e; }
+
+  .loc-tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 99px;
+    background: var(--pink-light);
+    color: var(--pink-deep);
+    margin-top: 2px;
+    align-self: flex-start;
+  }
+  .loc-tag.hotel { background: #ede9fe; color: #6d28d9; }
+  .loc-tag.conbini { background: #d1fae5; color: #065f46; }
+  .loc-tag.shopping { background: #fef3c7; color: #92400e; }
+  .loc-tag.terminal { background: #dbeafe; color: #1d4ed8; }
+
+  .naver-link {
+    display: inline-block;
+    font-size: 0.72rem;
+    color: #03c75a;
+    font-weight: 700;
+    text-decoration: none;
+    margin: 4px 0 2px;
+  }
+  .naver-link:hover { text-decoration: underline; }
+
+  .loc-item { cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; }
+  .loc-item:active { transform: scale(0.98); }
+
+  .loc-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 4px;
+  }
+
+  .copy-btn {
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--pink-deep);
+    background: var(--pink-light);
+    border: none;
+    padding: 4px 10px;
+    border-radius: 99px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    flex-shrink: 0;
+    font-family: 'Zen Maru Gothic', sans-serif;
+  }
+
+  .copy-btn.copied {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: rgba(61,42,53,0.9);
+    color: white;
+    font-size: 0.8rem;
+    padding: 10px 24px;
+    border-radius: 99px;
+    opacity: 0;
+    transition: opacity 0.3s, transform 0.3s;
+    pointer-events: none;
+    z-index: 999;
+    white-space: nowrap;
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* ===== CTA ===== */
+  .cta-section {
+    background: linear-gradient(160deg, #ff8fab 0%, #c77dff 60%, #a8edea 100%);
+    padding: 64px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-section::before {
+    content: '🇰🇷✈️💜💳🎉';
+    font-size: 3rem;
+    position: absolute;
+    top: -10px; left: -20px;
+    opacity: 0.15;
+    letter-spacing: 8px;
+    white-space: nowrap;
+    transform: rotate(-10deg);
+  }
+
+  .cta-section h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 12px;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  }
+
+  .cta-section p {
+    color: rgba(255,255,255,0.9);
+    font-size: 0.9rem;
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+
+  .cta-btn {
+    display: inline-block;
+    background: white;
+    color: var(--pink-deep);
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 14px 36px;
+    border-radius: 99px;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .cta-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.2);
+  }
+
+  .cta-note {
+    color: rgba(255,255,255,0.8);
+    font-size: 0.75rem;
+    margin-top: 16px;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--text);
+    color: rgba(255,255,255,0.6);
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 0.75rem;
+    line-height: 2;
+  }
+
+  footer strong { color: white; font-size: 1rem; }
+
+  /* ===== DIVIDER ===== */
+  .wave-divider {
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+  }
+
+  /* ===== ANIMATIONS ===== */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .fade-in.visible {
+    opacity: 1;
+    transform: none;
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-deco d1">💜</div>
+  <div class="hero-deco d2">💳</div>
+  <div class="hero-deco d3">🇰🇷</div>
+  <div class="hero-deco d4">✈️</div>
+
+  <div class="hero-emoji">💜</div>
+  <div class="hero-tag">by melo.</div>
+  <h1>釜山遠征の<br><span>お金どうする？</span><br>完全ガイド</h1>
+  <p style="margin-top:16px">WOWPASS・クレカの使い分けから<br>釜山の設置場所リストまで<br>全部まとめたよ🙌</p>
+
+  <div class="scroll-hint">
+    <span>スクロール</span>
+    <span style="font-size:1.2rem">↓</span>
+  </div>
+</div>
+
+<!-- FAIL SECTION -->
+<section class="fade-in">
+  <div class="section-tag">😭 失敗談</div>
+  <div class="section-title">最初、やらかした話する</div>
+  <p class="section-sub">遠征から帰ってきて明細見て萎えたやつ</p>
+
+  <div class="fail-card">
+    <div class="label">実話です</div>
+    <p>自分のクレカだけで全部払ってたら…</p>
+    <span class="big-num">手数料 3.85%</span>
+    <p>10万円使ったら<strong>3,850円</strong>が手数料に消えてた🫠<br>推しグッズ買えたやん…ってなった</p>
+  </div>
+
+  <div class="fail-card" style="background: linear-gradient(135deg, #f0e6ff, #e0f7fa);">
+    <div class="label" style="background: var(--lavender-light); color: var(--lavender-deep);">これ知ってほしい</div>
+    <p>カードによって手数料<strong>2倍以上</strong>違うし<br>WOWPASSとの使い分けで<br>もっとお得にできるんよね</p>
+  </div>
+</section>
+
+<!-- COMPARE SECTION -->
+<div class="compare-section fade-in">
+  <div class="compare-inner">
+    <div class="section-tag">💳 カード比較</div>
+    <div class="section-title">WOWPASS vs クレカ<br>どっちがいい？</div>
+    <p class="section-sub">釜山遠征ではnamaneカードは設置4か所のみ＆空港受取不可なのでほぼ非推奨🙅‍♀️</p>
+
+    <!-- WOWPASS -->
+    <div class="compare-card">
+      <div class="compare-header wowpass">
+        <div class="icon">💜</div>
+        <div>
+          <h3>WOWPASS</h3>
+          <div class="sub">釜山遠征のメイン</div>
+        </div>
+      </div>
+      <div class="compare-body">
+        <div class="compare-row">
+          <div class="key">釜山拠点数</div>
+          <div class="val">約53か所 <span class="badge good">多い</span></div>
+        </div>
+        <div class="compare-row">
+          <div class="key">空港受取</div>
+          <div class="val">軽電鉄空港駅 emart24で可</div>
+        </div>
+        <div class="compare-row">
+          <div class="key">発行手数料</div>
+          <div class="val">6,000ウォン</div>
+        </div>
+        <div class="compare-row">
+          <div class="key">外貨両替</div>
+          <div class="val">あり（市内両替所と同等レート）<span class="badge good">お得</span></div>
+        </div>
+        <div class="compare-row">
+          <div class="key">チャージ</div>
+          <div class="val">無人両替機・銀行振込・クレカ</div>
+        </div>
+        <div class="compare-row">
+          <div class="key">T-money</div>
+          <div class="val">一体型 <span class="badge good">交通も使える</span></div>
+        </div>
+        <div class="compare-row">
+          <div class="key">残高払戻し</div>
+          <div class="val">無人両替機で即時引出し可</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CREDIT CARD -->
+    <div class="compare-card">
+      <div class="compare-header credit">
+        <div class="icon">🌟</div>
+        <div>
+          <h3>自分のクレカ</h3>
+          <div class="sub">手数料が低いやつだけ使う</div>
+        </div>
+      </div>
+      <div class="compare-body">
+        <div class="compare-row">
+          <div class="key">使える場所</div>
+          <div class="val">ほぼどこでも</div>
+        </div>
+        <div class="compare-row">
+          <div class="key">海外手数料</div>
+          <div class="val">1.60%〜3.85% <span class="badge warn">カードによる</span></div>
+        </div>
+        <div class="compare-row">
+          <div class="key">ポイント</div>
+          <div class="val">カードによって貯まる <span class="badge good">お得</span></div>
+        </div>
+        <div class="compare-row">
+          <div class="key">おすすめ場面</div>
+          <div class="val">免税店・高額ショッピング</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NAMANE -->
+    <div class="namane-note">
+      <p>🙅‍♀️ <strong>釜山でnamaneカードは正直むずい…</strong><br>
+      設置場所が4か所しかなく、金海空港での受取も不可。<br>
+      ソウルメインならアリだけど、釜山遠征ならWOWPASS一択がおすすめ！</p>
+    </div>
+  </div>
+</div>
+
+<!-- FEE RANKING -->
+<section class="fade-in">
+  <div class="section-tag">💸 手数料ランキング</div>
+  <div class="section-title">クレカ海外手数料<br>安い順（2026年最新）</div>
+  <p class="section-sub">知らんと普通に損してるやつ。持ってるカード確認してみて！</p>
+
+  <div class="fee-rank">
+    <div class="fee-item">
+      <div class="fee-rank-num r1">1</div>
+      <div class="fee-info">
+        <div class="fee-name">イオンカード / JCBカード</div>
+        <div class="fee-cards">ビューカード(JCBブランド)も同率</div>
+      </div>
+      <div class="fee-pct">1.60%</div>
+    </div>
+    <div class="fee-item">
+      <div class="fee-rank-num r2">2</div>
+      <div class="fee-info">
+        <div class="fee-name">ダイナース / 三菱UFJ(Amex)</div>
+        <div class="fee-cards">年会費高めだけど手数料は優秀</div>
+      </div>
+      <div class="fee-pct">2.00%</div>
+    </div>
+    <div class="fee-item">
+      <div class="fee-rank-num r3">3</div>
+      <div class="fee-info">
+        <div class="fee-name">三菱UFJニコス（JCB）</div>
+        <div class="fee-cards">※2026年11月以降4.34%に改悪予定</div>
+      </div>
+      <div class="fee-pct">2.04%</div>
+    </div>
+    <div class="fee-item">
+      <div class="fee-rank-num r4">注</div>
+      <div class="fee-info">
+        <div class="fee-name">楽天・三井住友・PayPay・エポス等</div>
+        <div class="fee-cards">高め。使う場面を選んで</div>
+      </div>
+      <div class="fee-pct" style="color:#dc2626">3.63〜3.85%</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO USE -->
+<div class="howto-section fade-in">
+  <div style="max-width:480px;margin:0 auto;padding:0 24px;">
+    <div class="section-tag">🧠 使い分け術</div>
+    <div class="section-title">釜山遠征の正解ルート</div>
+    <p class="section-sub">この2枚があれば完璧🙌</p>
+
+    <div class="howto-card blue">
+      <div class="scene-badge">🔵 メインで使う</div>
+      <h4>💜 WOWPASS</h4>
+      <ul>
+        <li>到着したらすぐGET（釜山市内53か所）</li>
+        <li>食事・カフェ・コスメの日常払い</li>
+        <li>地下鉄・バスの交通費（T-money一体型）</li>
+        <li>現金が必要なときもここから引出し</li>
+        <li>帰国前に残高がでたら即時払戻しOK</li>
+      </ul>
+      <div class="bg-icon">💜</div>
+    </div>
+
+    <div class="howto-card purple">
+      <div class="scene-badge">🟡 ここぞで使う</div>
+      <h4>✨ クレカ（手数料1.6%のやつ）</h4>
+      <ul>
+        <li>免税店・デパートでの高額買い物</li>
+        <li>ポイント貯めたいときだけサッと出す</li>
+        <li>WOWPASSが使えないオンライン決済</li>
+      </ul>
+      <div class="bg-icon">💳</div>
+    </div>
+  </div>
+</div>
+
+<!-- WOWPASS APP SECTION -->
+<div class="howto-section fade-in" style="padding-top:0;">
+  <div style="max-width:480px;margin:0 auto;padding:0 24px 64px;">
+    <div class="section-tag">📱 アプリ登録＆招待コード</div>
+    <div class="section-title">WOWPASSの始め方</div>
+    <p class="section-sub">招待コードを入力してお得に始めよう！</p>
+
+    <!-- アプリDLボタン -->
+    <div style="display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap;">
+      <a href="https://apps.apple.com/us/app/wowpass-go-cashless-in-korea/id1626691440" target="_blank"
+        style="flex:1;min-width:140px;background:black;color:white;text-decoration:none;border-radius:14px;padding:12px 16px;display:flex;align-items:center;gap:8px;font-size:0.8rem;font-weight:700;">
+        <span style="font-size:1.4rem;">🍎</span>
+        <div><div style="font-size:0.65rem;opacity:0.7;">Download on the</div>App Store</div>
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.wow.wowpass" target="_blank"
+        style="flex:1;min-width:140px;background:#01875f;color:white;text-decoration:none;border-radius:14px;padding:12px 16px;display:flex;align-items:center;gap:8px;font-size:0.8rem;font-weight:700;">
+        <span style="font-size:1.4rem;">▶️</span>
+        <div><div style="font-size:0.65rem;opacity:0.8;">Google Play で手に入れよう</div>WOWPASS</div>
+      </a>
+    </div>
+
+    <!-- 釜山事前予約 -->
+    <a href="https://www.wowpass.io/ja/product?location=PUS" target="_blank"
+      style="display:block;background:linear-gradient(135deg,#ff8fab,#c77dff);color:white;text-decoration:none;border-radius:16px;padding:16px 20px;margin-bottom:24px;font-weight:700;font-size:0.9rem;text-align:center;">
+      🃏 釜山のWOWPASSカードを事前予約する →<br>
+      <span style="font-size:0.75rem;opacity:0.9;font-weight:400;">入国後すぐ受け取れます</span>
+    </a>
+
+    <!-- 招待コード手順 -->
+    <div class="howto-card blue" style="margin-bottom:16px;">
+      <div class="scene-badge">🎁 招待コード入力方法</div>
+      <h4>💜 招待コード：U8Z7J4E3</h4>
+      <ul>
+        <li>アプリをDL→アカウント登録（3秒！）</li>
+        <li>ホーム画面上部の<strong>「招待コードをお持ちですか？」</strong>バナーをタップ</li>
+        <li>バナーが見えない場合は<strong>「カードを登録する」</strong>をタップ→そこから入力できます</li>
+        <li>招待コードを入力→「招待コード登録成功！」と表示されればOK</li>
+        <li>この時点ではまだカード発行前でOK！次は韓国でカード発行</li>
+      </ul>
+      <div class="bg-icon">🎁</div>
+    </div>
+
+    <div style="background:linear-gradient(135deg,#fff0f5,#f0e6ff);border-radius:16px;padding:16px 20px;font-size:0.82rem;line-height:1.8;color:var(--text);">
+      ✨ <strong>招待特典</strong>：JPY・USDなどの外貨でWOWPASSにチャージすると<br>
+      <strong style="color:var(--pink-deep);font-size:1rem;">両替キャッシュバック 0.5%</strong> が残高にすぐ還元！<br>
+      📅 有効期間：2026年12月31日まで
+    </div>
+  </div>
+</div>
+
+<!-- LOCATION LIST -->
+<section class="location-section">
+  <div class="section-tag">📍 設置場所リスト</div>
+  <div class="section-title">釜山WOWPASS<br>設置場所まとめ</div>
+  <p class="section-sub">エリア別に分けたよ！ネイバーマップでそのままコピペして検索してね🗺️</p>
+
+  <!-- 空港・港 -->
+  <div class="area-block">
+    <div class="area-title">✈️ <span>空港・港エリア</span></div>
+    <div class="loc-item">
+      <div class="loc-name-jp">金海空港 イーマート24 S軽電鉄空港駅店</div>
+      <div class="loc-name-kr">김해공항 이마트24 S경전철공항역점</div>
+      <div class="loc-addr">부산광역시 강서구 공항진입로 108</div>
+      <a class="naver-link" href="https://naver.me/5zUUoy7F" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">釜山港 国際旅客2ターミナル</div>
+      <div class="loc-name-kr">부산항 국제여객 2터미널</div>
+      <div class="loc-addr">부산광역시 동구 충장대로 206</div>
+      <a class="naver-link" href="https://naver.me/xvCCtXYX" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag terminal">ターミナル</span>
+    </div>
+  </div>
+
+  <!-- 釜山駅・南浦洞 -->
+  <div class="area-block">
+    <div class="area-title">🚉 <span>釜山駅・南浦洞エリア</span></div>
+    <div class="loc-item">
+      <div class="loc-name-jp">スタンフォードホテル釜山</div>
+      <div class="loc-name-kr">스탠포드호텔 부산</div>
+      <div class="loc-addr">부산 중구 남포동5가 56-1</div>
+      <a class="naver-link" href="https://naver.me/xP8mLa2B" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">アヴェンツリーホテル釜山</div>
+      <div class="loc-name-kr">호텔 아벤트리 부산</div>
+      <div class="loc-addr">부산 중구 구덕로 62</div>
+      <a class="naver-link" href="https://naver.me/FCZZB7qq" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ラマダアンコール バイ ウィンダム釜山駅</div>
+      <div class="loc-name-kr">라마다앙코르 부산역호텔</div>
+      <div class="loc-addr">부산 동구 중앙대로 196번길 20</div>
+      <a class="naver-link" href="https://naver.me/5IS9IdaL" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">東横INN釜山駅1</div>
+      <div class="loc-name-kr">토요코인 부산역1</div>
+      <div class="loc-addr">부산 동구 중앙대로196번길 12</div>
+      <a class="naver-link" href="https://naver.me/xCBQBNe0" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">東横INN釜山中央駅</div>
+      <div class="loc-name-kr">토요코인 부산중앙역</div>
+      <div class="loc-addr">부산 중구 중앙대로 125</div>
+      <a class="naver-link" href="https://naver.me/F2ZbDfjE" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">イーマート24 釜山駅ASTI店</div>
+      <div class="loc-name-kr">이마트24 부산역ASTI점</div>
+      <div class="loc-addr">KTX釜山駅6番出口100m</div>
+      <a class="naver-link" href="https://naver.me/5oE5KD5f" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">GS25 釜山シティー店</div>
+      <div class="loc-name-kr">GS25 부산시티점</div>
+      <div class="loc-addr">釜山駅4番出口40m</div>
+      <a class="naver-link" href="https://naver.me/IItLqacu" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">GS25 釜山駅店</div>
+      <div class="loc-name-kr">GS25 부산역점</div>
+      <div class="loc-addr">釜山駅7番出口80m</div>
+      <a class="naver-link" href="https://naver.me/GV2LipIv" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ロッテ百貨店光復店</div>
+      <div class="loc-name-kr">롯데백화점 광복점</div>
+      <div class="loc-addr">南浦駅8番出口・地下1階コインロッカー前（10:30-20:30）</div>
+      <a class="naver-link" href="https://naver.me/FJOO65jE" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ロッテマート光復店</div>
+      <div class="loc-name-kr">롯데마트 광복점</div>
+      <div class="loc-addr">南浦駅8番出口50m・地下1階食品売場入口（10:00-23:00）</div>
+      <a class="naver-link" href="https://naver.me/5t77elDo" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">釜山 Ready Young 薬局</div>
+      <div class="loc-name-kr">부산 레디영 약국</div>
+      <div class="loc-addr">1号線チャガルチ駅7番出口130m・1階店舗内（10:00-23:00）</div>
+      <a class="naver-link" href="https://naver.me/xcggJGXr" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">薬局</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">GS25チャガルチ店</div>
+      <div class="loc-name-kr">GS25 자갈치점</div>
+      <div class="loc-addr">1号線チャガルチ駅10番出口160m・GS25コンビニ内（24H）</div>
+      <a class="naver-link" href="https://naver.me/xxooAenM" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">オリーブヤング光復タウン店</div>
+      <div class="loc-name-kr">올리브영 광복타운점</div>
+      <div class="loc-addr">1号線チャガルチ駅7番出口220m・1階店舗内（10:30-22:30）</div>
+      <a class="naver-link" href="https://naver.me/xfbbRmeb" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">グリフィンベイホテル</div>
+      <div class="loc-name-kr">그리핀베이호텔</div>
+      <div class="loc-addr">1号線南浦駅2番出口280m・2階フロント（24H）</div>
+      <a class="naver-link" href="https://naver.me/5SKKakVU" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ベイハウンドホテル</div>
+      <div class="loc-name-kr">베이하운드호텔</div>
+      <div class="loc-addr">1号線南浦駅8番出口630m・2階ロビー（24H）</div>
+      <a class="naver-link" href="https://naver.me/xB77sEom" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ホテルフォレプレミア南浦</div>
+      <div class="loc-name-kr">호텔 포레 프리미어 남포</div>
+      <div class="loc-addr">1号線チャガルチ駅7番出口200m・1階入口（24H）</div>
+      <a class="naver-link" href="https://naver.me/F6QQbyss" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">南浦大同薬局</div>
+      <div class="loc-name-kr">남포대동약국</div>
+      <div class="loc-addr">1号線南浦駅1番出口150m・1階店舗内部（09:00-21:00）</div>
+      <a class="naver-link" href="https://naver.me/5T00i1ji" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">薬局</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">釜山国際クルーズターミナル（影島）</div>
+      <div class="loc-name-kr">부산국제크루즈터미널（영도）</div>
+      <div class="loc-addr">KTX釜山駅から車約20分（06:00-23:59）</div>
+      <a class="naver-link" href="https://naver.me/xvCCtXYX" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag terminal">ターミナル</span>
+    </div>
+  </div>
+
+  <!-- 西面 -->
+  <div class="area-block">
+    <div class="area-title">🌆 <span>西面（ソミョン）エリア</span></div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ロッテホテル釜山</div>
+      <div class="loc-name-kr">롯데호텔 부산</div>
+      <div class="loc-addr">부산 부산진구 가야대로 772</div>
+      <a class="naver-link" href="https://naver.me/5oE5yZxp" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ソラリア西鉄ホテル釜山</div>
+      <div class="loc-name-kr">솔라리아니시테츠호텔부산</div>
+      <div class="loc-addr">부산 부산진구 서전로 39（전포동 666-8）</div>
+      <a class="naver-link" href="https://naver.me/xnh1XXCS" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ロッテ百貨店釜山本店</div>
+      <div class="loc-name-kr">롯데백화점 부산본점</div>
+      <div class="loc-addr">부산 부산진구 가야대로 772</div>
+      <a class="naver-link" href="https://naver.me/xZVbDc9R" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">東横INN釜山西面</div>
+      <div class="loc-name-kr">토요코인 부산서면</div>
+      <div class="loc-addr">부산 부산진구 서전로 39（전포동 666-8）</div>
+      <a class="naver-link" href="https://naver.me/xrSQKKQx" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">イーマート24 釜山西面駅店</div>
+      <div class="loc-name-kr">이마트24 부산서면역점</div>
+      <div class="loc-addr">부산 부산진구 서면로 74（부전동 257-3）</div>
+      <a class="naver-link" href="https://naver.me/FafWjMfX" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">オリーブヤング釜山田浦駅店</div>
+      <div class="loc-name-kr">올리브영 부산전포역점</div>
+      <div class="loc-addr">부산 부산진구 전포대로199번길 9</div>
+      <a class="naver-link" href="https://naver.me/52aahHNQ" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">OFF BEAUTY 釜山西面店</div>
+      <div class="loc-name-kr">오프뷰티 부산서면점</div>
+      <div class="loc-addr">부산 부산진구 중앙대로692번길 22（부전동 205-1）</div>
+      <a class="naver-link" href="https://naver.me/F4LI1fpv" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">オリーブヤング西面タウン店</div>
+      <div class="loc-name-kr">올리브영 서면타운점</div>
+      <div class="loc-addr">부산 부산진구 중앙대로 704-1（부전동 165-3）</div>
+      <a class="naver-link" href="https://naver.me/FXwG17F7" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">You&I クリニック 釜山</div>
+      <div class="loc-name-kr">유앤아이 클리닉 부산</div>
+      <div class="loc-addr">1・2号線西面駅1番出口400m・4階病院内（10:00-20:00）</div>
+      <a class="naver-link" href="https://naver.me/GmppVDwT" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">クリニック</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">プムグローバル医院 釜山店</div>
+      <div class="loc-name-kr">품글로벌의원 부산점</div>
+      <div class="loc-addr">1・2号線西面駅1番出口280m・1階受付横（11:00-17:00）</div>
+      <a class="naver-link" href="https://naver.me/GHLLDXdX" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">クリニック</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">イーマート24 R西面アーバンステイ店</div>
+      <div class="loc-name-kr">이마트24 R서면어반스테이점</div>
+      <div class="loc-addr">1・2号線西面駅12番出口80m・1階コンビニ内（24H）</div>
+      <a class="naver-link" href="https://naver.me/5B00kdrS" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">釜山ビジネスホテル</div>
+      <div class="loc-name-kr">부산 비즈니스 호텔</div>
+      <div class="loc-addr">부산광역시 부산진구 부전로 67（부전동 512-4）</div>
+      <a class="naver-link" href="https://naver.me/GuCCD1ux" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">セントラルセブンホテル</div>
+      <div class="loc-name-kr">센트럴세븐호텔</div>
+      <div class="loc-addr">釜田駅1番出口80m・17階フロント（24H）</div>
+      <a class="naver-link" href="https://naver.me/xSBBN9Sy" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">コネクト現代</div>
+      <div class="loc-name-kr">코넥트현대</div>
+      <div class="loc-addr">1号線凡一駅7番出口15m・1階エレベーター付近（10:30-21:00）</div>
+      <a class="naver-link" href="https://naver.me/5o00XoBA" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+  </div>
+
+  <!-- 海雲台 -->
+  <div class="area-block">
+    <div class="area-title">🌊 <span>海雲台（ヘウンデ）エリア</span></div>
+    <div class="loc-item">
+      <div class="loc-name-jp">L7海雲台</div>
+      <div class="loc-name-kr">L7 해운대</div>
+      <div class="loc-addr">부산 해운대구 해운대로570번길 55（우동 626-2）</div>
+      <a class="naver-link" href="https://naver.me/GBFHgVBy" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">フェアフィールド・バイ・マリオット釜山</div>
+      <div class="loc-name-kr">페어필드 바이 메리어트 부산</div>
+      <div class="loc-addr">부산 서구 송도해변로 113</div>
+      <a class="naver-link" href="https://naver.me/GaldOPqW" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ラマダアンコール バイ ウィンダム釜山海雲台</div>
+      <div class="loc-name-kr">라마다앙코르 바이 윈덤 부산 해운대</div>
+      <div class="loc-addr">부산 해운대구 구남로 9（우동 603-19）</div>
+      <a class="naver-link" href="https://naver.me/GKUJrstz" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">シグニエル釜山</div>
+      <div class="loc-name-kr">시그니엘 부산</div>
+      <div class="loc-addr">부산 해운대구 달맞이길 30（중동 1829）</div>
+      <a class="naver-link" href="https://naver.me/F5D1JmAs" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">東横INN釜山海雲台2</div>
+      <div class="loc-name-kr">토요코인 부산해운대2</div>
+      <div class="loc-addr">부산 해운대구 해운대해변로237번길 5（우동 648-2）</div>
+      <a class="naver-link" href="https://naver.me/xCBQdEWA" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">オリーブヤング釜山BEXCO店</div>
+      <div class="loc-name-kr">올리브영 부산BEXCO점</div>
+      <div class="loc-addr">부산 해운대구 센텀동로 9 112-2호（우동 1498）</div>
+      <a class="naver-link" href="https://naver.me/GArr6p0E" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">トラベロッジスイート釜山センタム</div>
+      <div class="loc-name-kr">트래블로지 스위트 부산 센텀</div>
+      <div class="loc-addr">부산 해운대구 APEC로 21（우동 1513）</div>
+      <a class="naver-link" href="https://naver.me/xucpY7PI" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">新羅ステイ海雲台</div>
+      <div class="loc-name-kr">신라스테이 해운대</div>
+      <div class="loc-addr">부산 해운대구 해운대로570번길 46（우동 629-6）</div>
+      <a class="naver-link" href="https://naver.me/F0z2mzjC" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">海雲台ブルーストーリーホテル</div>
+      <div class="loc-name-kr">해운대 블루스토리호텔</div>
+      <div class="loc-addr">부산 해운대구 해운대해변로237번길 11</div>
+      <a class="naver-link" href="https://naver.me/FjmmjprE" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">マリソルホテル</div>
+      <div class="loc-name-kr">마리솔호텔</div>
+      <div class="loc-addr">2号線海雲台駅3番出口330m・3階ロビー（24H）</div>
+      <a class="naver-link" href="https://naver.me/xF44rgw7" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">オリーブヤング海雲台セントラル店</div>
+      <div class="loc-name-kr">올리브영 해운대센트럴점</div>
+      <div class="loc-addr">2号線海雲台駅1番出口320m・1階店舗内（10:00-23:00）</div>
+      <a class="naver-link" href="https://naver.me/x2YYkH8C" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">セブンイレブン NewWave ザ海雲台店</div>
+      <div class="loc-name-kr">세븐일레븐 뉴웨이브 더해운대점</div>
+      <div class="loc-addr">2号線海雲台駅5番出口340m・1階コンビニ内（24H）</div>
+      <a class="naver-link" href="https://naver.me/5ajjt9Ic" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">セブンイレブン 海雲台ビーチ店</div>
+      <div class="loc-name-kr">세븐일레븐 해운대비치점</div>
+      <div class="loc-addr">2号線海雲台駅5番出口400m・コンビニ外（24H）</div>
+      <a class="naver-link" href="https://naver.me/Ghww8ci2" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">CU 海雲台クナムロ</div>
+      <div class="loc-name-kr">CU 해운대구남로점</div>
+      <div class="loc-addr">海雲台駅3番出口290m・CUコンビニ内（24H）</div>
+      <a class="naver-link" href="https://naver.me/5eDDwkh7" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">釜山アクアリウム</div>
+      <div class="loc-name-kr">부산아쿠아리움</div>
+      <div class="loc-addr">海雲台駅5番出口海水浴場方面560m・1階出口付近（10:00-20:00）</div>
+      <a class="naver-link" href="https://naver.me/xUZZtHmc" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">観光地</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">アンニョン、マート（海雲台伝統市場）</div>
+      <div class="loc-name-kr">안녕, 마트</div>
+      <div class="loc-addr">2号線海雲台駅3番出口420m・海雲台伝統市場1階外（09:00-01:00）</div>
+      <a class="naver-link" href="https://naver.me/FCZZBc2U" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">観光地</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">セブンイレブン New Wave 広安里店</div>
+      <div class="loc-name-kr">세븐일레븐 뉴웨이브 광안리점</div>
+      <div class="loc-addr">2号線広安駅5番出口610m・1階セブンイレブン内（24H）</div>
+      <a class="naver-link" href="https://naver.me/IGssGxee" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">CU民楽海辺店</div>
+      <div class="loc-name-kr">CU 민락해변점</div>
+      <div class="loc-addr">広安里ビーチ・民楽海辺公園向かい側・CUコンビニ内部（24H）</div>
+      <a class="naver-link" href="https://naver.me/FfssWxnh" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag conbini">コンビニ 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ケントホテル 広安里</div>
+      <div class="loc-name-kr">켄트호텔 광안리</div>
+      <div class="loc-addr">2号線広安駅5番出口720m・1階ロッカー横（24H）</div>
+      <a class="naver-link" href="https://naver.me/FiPPOGHP" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+  </div>
+
+  <!-- その他 -->
+  <div class="area-block">
+    <div class="area-title">🏬 <span>蓮山・東釜山・その他エリア</span></div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ハイアットプレイス釜山蓮山</div>
+      <div class="loc-name-kr">하얏트 플레이스 부산 연산</div>
+      <div class="loc-addr">부산 연제구 중앙대로 1121 6층（연산동 1124-25）</div>
+      <a class="naver-link" href="https://naver.me/xen0iF6J" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル 24H</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">新羅ステイ西釜山</div>
+      <div class="loc-name-kr">신라스테이 서부산</div>
+      <div class="loc-addr">金海国際空港から車約15分・5階ロビー（06:00-05:40）</div>
+      <a class="naver-link" href="https://naver.me/GEdduE0S" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag hotel">ホテル</span>
+    </div>
+    <div class="loc-item">
+      <div class="loc-name-jp">ロッテプレミアムアウトレット東釜山店</div>
+      <div class="loc-name-kr">롯데프리미엄아울렛 동부산점</div>
+      <div class="loc-addr">부산광역시 기장군 기장읍 기장해안로 147</div>
+      <a class="naver-link" href="https://naver.me/GIIIG9ls" target="_blank">🗺️ ネイバーマップで開く</a>
+      <span class="loc-tag shopping">ショッピング</span>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-section fade-in">
+  <h2>釜山遠征、楽しんできてね🇰🇷💜</h2>
+  <p>このページ、遠征前にスクショorブックマークしておいてね！</p>
+  <a href="https://www.instagram.com/melo.bts_/" target="_blank" class="cta-btn">📸 @melo.bts_ をフォロー</a>
+
+  <div style="background:rgba(255,255,255,0.15);backdrop-filter:blur(8px);border-radius:20px;padding:24px;margin-top:32px;text-align:left;max-width:400px;margin-left:auto;margin-right:auto;">
+    <p style="color:white;font-size:0.8rem;font-weight:700;letter-spacing:0.1em;margin-bottom:12px;">🎁 WOWPASSお得な招待コード</p>
+    <p style="color:white;font-size:1rem;font-weight:700;margin-bottom:8px;">韓国の旅はWOWPASS一枚で！</p>
+    <div style="background:rgba(255,255,255,0.2);border-radius:12px;padding:16px;margin-bottom:12px;">
+      <p style="color:white;font-size:1.4rem;font-weight:700;letter-spacing:0.15em;text-align:center;">U8Z7J4E3</p>
+    </div>
+    <p style="color:rgba(255,255,255,0.9);font-size:0.8rem;line-height:1.8;">✨ 招待特典：外貨チャージで<strong style="color:white;">両替キャッシュバック0.5%</strong>が残高にすぐ還元！<br>
+    📅 有効期間：2026年12月31日まで</p>
+    <div style="margin-top:16px;font-size:0.78rem;color:rgba(255,255,255,0.85);line-height:2;">
+      <p>① WOWPASSアプリをダウンロード</p>
+      <p>② 「招待コードをお持ちですか？」に入力</p>
+      <p>③ 韓国でカード発行・外貨チャージ</p>
+      <p>④ カードをアプリに登録→5分以内に還元！</p>
+    </div>
+  </div>
+
+  <div style="margin-top:24px;">
+    <a href="https://naver.me/5SKKysAE" target="_blank" style="display:inline-block;background:rgba(255,255,255,0.2);color:white;font-weight:700;font-size:0.85rem;padding:12px 24px;border-radius:99px;text-decoration:none;border:2px solid rgba(255,255,255,0.5);">🗺️ ネイバーマップでWOWPASS設置場所を見る</a>
+  </div>
+
+  <p class="cta-note" style="margin-top:16px;">※情報は随時更新しています。現地では必ずWOWPASSアプリで最新情報をご確認ください。</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <strong>melo.</strong><br>
+  ARMY向け韓国遠征お役立ち情報<br>
+  Instagram: @melo.
+</footer>
+
+<!-- Toast -->
+<div class="toast" id="toast">📋 コピーしました！</div>
+
+<script>
+  // Fade in on scroll
+  const fadeEls = document.querySelectorAll('.fade-in');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0, rootMargin: '0px 0px -30px 0px' });
+  fadeEls.forEach(el => observer.observe(el));
+
+  // 初期表示時に既に見えている要素を即時表示
+  setTimeout(() => {
+    fadeEls.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight) el.classList.add('visible');
+    });
+  }, 100);
+
+  // Toast helper
+  function showToast() {
+    const t = document.getElementById('toast');
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2000);
+  }
+
+  // コピーボタンを動的生成
+  document.querySelectorAll('.loc-item').forEach(item => {
+    const addrEl = item.querySelector('.loc-addr');
+    const tagEl = item.querySelector('.loc-tag');
+    if (!addrEl) return;
+
+    const addr = addrEl.textContent.trim();
+
+    // タグをloc-bottomに移動してコピーボタンと並べる
+    const bottom = document.createElement('div');
+    bottom.className = 'loc-bottom';
+
+    const btn = document.createElement('button');
+    btn.className = 'copy-btn';
+    btn.textContent = '📋 住所をコピー';
+
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      navigator.clipboard.writeText(addr).then(() => {
+        btn.textContent = '✓ コピー済み';
+        btn.classList.add('copied');
+        showToast();
+        setTimeout(() => {
+          btn.textContent = '📋 住所をコピー';
+          btn.classList.remove('copied');
+        }, 2000);
+      });
+    });
+
+    if (tagEl) {
+      bottom.appendChild(tagEl);
+    }
+    bottom.appendChild(btn);
+    item.appendChild(bottom);
+  });
+</script>
+
+</body>
+</html>
